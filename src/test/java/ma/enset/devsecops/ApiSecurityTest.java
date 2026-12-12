@@ -18,7 +18,7 @@ class ApiSecurityTest {
     void publicEndpointIsAccessible() throws Exception {
         mvc.perform(get("/api/public"))
             .andExpect(status().isOk())
-            .andExpect(jsonPath("$.message").value("Bienvenue"));
+            .andExpect(jsonPath("$.message").value("Échec volontaire du TP"));
     }
  
     @Test
